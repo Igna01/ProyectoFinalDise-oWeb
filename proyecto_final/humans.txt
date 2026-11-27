@@ -1,33 +1,25 @@
-/* EQUIPO */
-
 Proyecto: USDecide
-Materia: [completar]
+Materia: Diseño y Desarrollo Web
 Grupo: 5
 
-Nombre: Ignacio Miranda
+Nombre: Del Frate, Manuel
+Rol: [completar]
+Responsabilidades: [completar]
+Contacto: [completar]
+
+Nombre: Kupersmid, Maia
+Rol: [completar]
+Responsabilidades: [completar]
+Contacto: [completar]
+
+Nombre: Miranda, Ignacio
 Rol: [completar: UX Researcher / UI Designer / Frontend Developer / QA-Documentación]
 Responsabilidades: [completar]
 Contacto: [completar]
 
-Nombre: Maia Kupersmid
-Rol: [completar]
-Responsabilidades: [completar]
-Contacto: [completar]
-
-Nombre: Manuel Del Frate
-Rol: [completar]
-Responsabilidades: [completar]
-Contacto: [completar]
-
 /* MATRIZ DE ROLES */
-
 Rol                         | Responsable | Responsabilidades específicas
 UX Researcher               | [completar] | [completar]
 UI Designer                 | [completar] | [completar]
 Frontend Developer          | [completar] | [completar]
 QA / Documentación          | [completar] | [completar]
-
-/* SITIO */
-
-Estándares: HTML5, CSS3, Bootstrap 5.3.8, JavaScript
-Última actualización: 2026-11-26
